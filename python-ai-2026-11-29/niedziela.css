@@ -1,0 +1,444 @@
+.lesson-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65em;
+  margin: .45em 0;
+  font-size: .82em;
+}
+.lesson-compare .lesson-card {
+  min-width: 0;
+  border: 1px solid #a6c0b3;
+  border-top: .18em solid #176250;
+  background: #f4f7f3;
+  color: #183036;
+  padding: .35em .65em;
+}
+.lesson-compare .lesson-card p { margin: .25em 0; }
+.lesson-compare .lesson-card code { overflow-wrap: anywhere; }
+.rise-enabled .toc-notebook { display: none; }
+.rise-enabled .toc-rise[hidden] { display: inline; }
+/* Keep RISE's skipped cells hidden even when the code layout uses a grid. */
+body.rise-enabled .reveal .slides .cell.reveal-skip { display: none !important; }
+.rise-enabled section:has(.raport-csv-fit) .code_cell:not(.reveal-skip) {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+}
+.rise-enabled section:has(.raport-csv-fit) .CodeMirror {
+  font-size: .82em;
+  line-height: 1.18;
+}
+.rise-enabled .text_cell_render:has(> .ai-interface-fit) {
+  & h2 { margin-block: .25em .18em; }
+  & > p, & > ol { margin-block: .35em; line-height: 1.2; }
+  & > pre { margin-block: .25em; padding-block: .2em; }
+}
+.rise-enabled .text_cell_render:has(> .ai-prompt-fit) > pre {
+  width: 100%;
+  font-size: .76em;
+  line-height: 1.22;
+}
+.text_cell_render:has(> .lesson-quote-fit) > blockquote {
+  width: auto;
+  margin: .32em 0;
+  padding: .22em .65em;
+  border-left: .18em solid #176250;
+  background: #edf3ec;
+  color: #183036;
+  font-style: normal;
+  line-height: 1.22;
+}
+.text_cell_render:has(> .lesson-quote-fit) > blockquote > :is(p, ol, ul) {
+  margin-block: .25em;
+}
+.agent-flow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65em;
+  margin-block: .55em;
+  font-size: .9em;
+}
+.agent-flow > div {
+  background: #f8f2e3;
+  color: #183036;
+  border: 1px solid #c6b795;
+  border-top: .2em solid #94722e;
+  padding: .5em .7em;
+}
+.agent-flow > div + div {
+  background: #e8f1eb;
+  border-color: #aac5b8;
+  border-top-color: #176250;
+}
+.agent-flow ol { margin: .35em 0 .15em; padding-left: 1.25em; }
+.agent-flow li + li { margin-top: .22em; }
+.rise-enabled .text_cell_render:has(> .oop-diagram-copy) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: .2em .7em;
+  align-items: center;
+}
+.rise-enabled .text_cell_render:has(> .oop-diagram-copy) > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: .12em;
+}
+.rise-enabled .oop-diagram-copy { font-size: .86em; line-height: 1.24; }
+.rise-enabled .oop-diagram-copy :is(p, ul) { margin-block: .35em; }
+.rise-enabled .text_cell_render:has(> .oop-diagram-copy) img {
+  width: auto;
+  max-width: 100%;
+  max-height: 45vh;
+}
+.rise-enabled .text_cell_render:has(> .oop-diagram-copy) > p { margin: 0; }
+.rise-enabled .text_cell_render:has(> .oop-diagram-copy) > p:last-child {
+  grid-column: 2;
+  font-size: .52em;
+}
+.text_cell_render > p:has(> img[alt^="Znak:"]) {
+  float: right;
+  margin: .12em 0 .35em .8em;
+}
+.text_cell_render > p > img[alt^="Znak:"] {
+  width: 2.4em;
+  height: 2.4em;
+  object-fit: contain;
+}
+.rise-enabled .lesson-opening {
+  display: inline-block; background: #e7ece1; color: #183036;
+  border-left: .26em solid #176250; padding: .18em .55em;
+  margin: .3em 0 .8em; font-weight: bold; letter-spacing: .06em;
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Program-działał.-Co-się-zmieniło?"]) .text_cell_render > p {
+  font-size: .88em;
+  line-height: 1.24;
+  margin: .38em 0;
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Program-działał.-Co-się-zmieniło?"]) .text_cell_render > pre {
+  margin-block: .2em;
+  padding-block: .2em;
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2:is(
+  [id="Liczba,-string-i-wartość-logiczna"], [id="Konwersja-typu"],
+  [id="Lista:-kiedy-elementów-może-przybywać"], [id="Indeks-zaczyna-się-od-zera"], [id="Krotka:-odczyt-i-rozpakowanie"],
+  [id="Jak-czytać-zapis-wycinka"], [id="Słownik-i-zbiór"], [id="Słownik-z-par"],
+  [id="Klucze,-wartości-i-pary"], [id="Zbiory-bez-powtórzeń"], [id="Przypisanie-i-porównanie"],
+  [id="Dwa-zbiory-zgłoszeń"], [id="Pytanie:-policz-tylko-nieudane-próby"],
+  [id="Dwie-listy,-jeden-słownik"], [id="Graniczny-próg-ostrzeżenia"]
+)) {
+  & .text_cell_render { padding-block: .14em; }
+  & h2 { margin-block: .25em .08em; }
+  & .text_cell_render > p { font-size: .88em; line-height: 1.22; margin: .25em 0; }
+  & .CodeMirror { margin-bottom: .14em; }
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2:is(
+  [id="Słownik-i-zbiór"], [id="Słownik-z-par"], [id="Klucze,-wartości-i-pary"],
+  [id="Zbiory-bez-powtórzeń"], [id="Konwersja-typu"], [id="Jak-czytać-zapis-wycinka"],
+  [id="Dwa-zbiory-zgłoszeń"], [id="Pytanie:-policz-tylko-nieudane-próby"],
+  [id="Dwie-listy,-jeden-słownik"], [id="Graniczny-próg-ostrzeżenia"]
+)) {
+  & .code_cell:has(.output_area) {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  & .output_area > .prompt { display: none; }
+  & .output_subarea { max-width: 100%; }
+  & .CodeMirror { line-height: 1.15; }
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2:is([id="Słownik-z-par"], [id="Klucze,-wartości-i-pary"])) {
+  & .code_cell:has(.output_area) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  & .output_subarea pre { white-space: pre-wrap; }
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Słownik-i-zbiór"]) .output_subarea pre {
+  white-space: pre-wrap;
+}
+.rise-enabled img[alt="Jupyter"], .rise-enabled img[alt="Interfejs PyCharma"] { max-width: min(75%, 900px); max-height: 42vh; }
+.rise-enabled .pycharm-tour img { max-width: 75%; max-height: 50vh; }
+.rise-enabled .CodeMirror-scroll { max-height: 43vh; }
+.rise-enabled .output_area { max-height: 23vh; overflow: auto; }
+.rise-enabled .text_cell_render:has(.pycharm-layout) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  column-gap: 1em;
+  align-items: center;
+}
+.rise-enabled .text_cell_render:has(.pycharm-layout) > h2 { grid-column: 1 / -1; }
+.rise-enabled .text_cell_render > p:has(.pycharm-layout) { display: none; }
+.rise-enabled .text_cell_render:has(.pycharm-layout) > p,
+.rise-enabled .text_cell_render:has(.pycharm-layout) > ol { margin: 0; }
+.rise-enabled .text_cell_render:has(.pycharm-layout) > ol { padding-left: 1.2em; }
+.rise-enabled .text_cell_render:has(.pycharm-layout) li + li { margin-top: .5em; }
+.rise-enabled .text_cell_render:has(.pycharm-layout) img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  object-position: left center;
+  margin: 0;
+}
+.rise-enabled .text_cell_render:has(> .jupyter-intro-copy) {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: .5em 1em;
+  align-items: center;
+}
+.rise-enabled .text_cell_render:has(> .jupyter-intro-copy) > h2 { grid-column: 1 / -1; }
+.rise-enabled .jupyter-intro-copy { font-size: .87em; line-height: 1.32; }
+.rise-enabled .jupyter-intro-copy p { margin: 0 0 .65em; }
+.rise-enabled .jupyter-intro-copy p:last-child { margin-bottom: 0; }
+.rise-enabled .jupyter-intro-copy + p { margin: 0; }
+.rise-enabled .jupyter-intro-copy + p img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 40vh;
+  object-fit: contain;
+  margin: 0;
+}
+.rise-enabled .text_cell_render > p:has(.pycharm-screenshot) { display: none; }
+.rise-enabled .text_cell_render:has(.pycharm-screenshot) img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 40vh;
+  margin: 0;
+}
+.rise-enabled .text_cell_render:has(.pycharm-screenshot) > p:last-child {
+  font-size: .54em;
+}
+.rise-enabled .text_cell_render:has(.pycharm-screenshot) > p { margin: .22em 0; }
+.rise-enabled .text_cell_render:has(.pycharm-screenshot) > h2 { margin-bottom: .15em; }
+.rise-enabled .text_cell_render:has(.pycharm-screenshot) img[alt^="PyCharm: lista commitów"] {
+  max-height: 35vh;
+}
+.rise-enabled .text_cell_render:has(> .lesson-art-copy) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  gap: 1.15em;
+  align-items: center;
+}
+.rise-enabled .lesson-art-copy h1 {
+  font-size: 1.78em;
+  line-height: 1.08;
+  margin: 0 0 .22em;
+}
+.rise-enabled .lesson-art-copy p { margin: .38em 0 0; }
+.rise-enabled .text_cell_render:has(.example-art) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  column-gap: 1em;
+  align-items: center;
+}
+.rise-enabled .text_cell_render:has(.example-art) > h2 { grid-column: 1 / -1; }
+.rise-enabled .text_cell_render > p:has(.example-art) { display: none; }
+.rise-enabled .text_cell_render:has(.example-art) > p { margin: .2em 0; }
+.rise-enabled .text_cell_render:has(.example-art) img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 25vh;
+  margin: 0 auto;
+}
+.rise-enabled .text_cell_render p:has(.chat-prompt) {
+  margin: 0;
+  line-height: 1;
+}
+.rise-enabled .text_cell_render p:has(.chat-prompt) + p { margin-top: .2em; }
+.rise-enabled section:has(.chat-prompt) .fragment > .text_cell .text_cell_render p { margin: .2em 0; }
+.rise-enabled .chat-prompt {
+  display: inline-block;
+  padding: .28em .55em;
+  background: #e7ece1;
+  color: #176250;
+  font-size: .67em;
+  font-weight: bold;
+}
+.rise-enabled section:has(.chat-prompt) .CodeMirror-scroll { max-height: 29vh; }
+.rise-enabled .question-code {
+  margin: .18em 0 .3em;
+  padding: .25em .5em;
+  font-size: .58em;
+  line-height: 1.07;
+  background: #f1f3ef;
+}
+.rise-enabled section:has(> .fragment.visible .code_cell) .question-code { display: none; }
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Krotka-w-krotce:-dostęp-do-elementu"]) {
+  & .text_cell_render { padding-block: .18em; }
+  & h2 { margin-block: .28em .12em; }
+  & .text_cell_render > p { margin-block: .28em; }
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Dwa-miejsca,-ten-sam-projekt"]) {
+  & .text_cell_render p { margin: .28em 0; line-height: 1.27; }
+  & > .fragment .text_cell_render { font-size: .84em; }
+  & .lesson-compare { margin: .35em 0; gap: .55em; }
+  & .lesson-card { padding: .23em .55em; }
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Ten-sam-kod-w-PyCharmie-i-Jupyterze"]) {
+  & .text_cell_render > p { margin: .32em 0; }
+  & p:has(img[alt^="Panel Run PyCharma"]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .55em;
+  }
+  & img[alt^="Panel Run PyCharma"] { width: 100%; margin: 0; height: auto; }
+  & .fragment .code_cell { padding-block: 0; margin-block: .18em; }
+}
+.rise-enabled .text_cell_render:has(> .lesson-art-copy) > p { margin: 0; }
+.rise-enabled .text_cell_render:has(> .lesson-art-copy) img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 51vh;
+  object-fit: contain;
+  margin: 0;
+}
+
+/* Keep long examples and their output together without changing notebook cells. */
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2:is(
+  [id="Warunek-i-wcięcia"],
+  [id="Żaden-warunek-nie-pasuje?"],
+  [id="Pytanie:-policz-tylko-nieudane-próby"],
+  [id="Parametry-i-wartość-zwracana"],
+  [id="Logika-i-krótkie-obliczanie"],
+  [id="Pętla-while-i-przerwanie"],
+  [id="Pomijanie-iteracji"],
+  [id="Pierwsze-sprawdzenie-funkcji"],
+  [id="Mała-rekurencja:-gdzie-się-zatrzyma?"],
+  [id="Porządek-po-błędzie:-finally"],
+  [id="Jaki-typ-błędu-zgłosi-interpreter?"],
+  [id="Odczyt-pliku-PCAP"],
+  [id="Inicjalizacja-obiektu"],
+  [id="Stan-i-zachowanie:-konto"],
+  [id="Dwie-instancje-tej-samej-klasy"],
+  [id="Pętla-po-elementach-bez-indeksu"],
+  [id="Dwie-nazwy-tego-samego-pojazdu"],
+  [id="Klasa-bazowa-i-klasa-pochodna"],
+  [id="Głosowanie-przed-testami"],
+  [id="Poprawka-i-powtórka-tych-samych-testów"]
+)) {
+  & .code_cell {
+    display: grid;
+    grid-template-columns: minmax(0, 3.25fr) minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+  }
+  & .input,
+  & .inner_cell,
+  & .output_wrapper { min-width: 0; }
+  & .input .prompt_container,
+  & .output_wrapper .prompt { display: none; }
+  & .CodeMirror {
+    font-size: 23px;
+    line-height: 1.18;
+  }
+  & .CodeMirror-scroll {
+    max-height: none;
+  }
+  & .output_wrapper {
+    border-left: 3px solid #176250;
+    background: #e7ece1;
+    padding: 8px 10px;
+  }
+  & .output_wrapper::before {
+    content: "Wynik";
+    display: block;
+    margin-bottom: 5px;
+    color: #176250;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  & .output_area {
+    max-height: none;
+    overflow: visible;
+  }
+  & .output_subarea {
+    max-width: 100%;
+    padding: 0;
+  }
+  & .output_area pre {
+    font-size: 20px;
+    line-height: 1.2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2:is(
+  [id="Pytanie:-policz-tylko-nieudane-próby"],
+  [id="Głosowanie-przed-testami"],
+  [id="Poprawka-i-powtórka-tych-samych-testów"]
+)) {
+  & .code_cell { grid-template-columns: minmax(0, 5fr) minmax(0, 1fr); }
+  & .CodeMirror { font-size: 18px; }
+}
+
+.rise-enabled section[id^="slide-"]:has(> .text_cell h2[id="Szerszy-zestaw:-obie-wersje-pod-tym-samym-teście"]) .CodeMirror {
+  font-size: 20px;
+}
+
+.rise-enabled .reveal .slides section[id^="slide-"]:has(> .text_cell :is(.lesson-3-fit, .live-quiz-fit)) {
+  & .text_cell_render { padding-block: .1em; }
+  & .text_cell_render > h2 { margin-block: .22em .12em; }
+  & .text_cell_render > p { margin-block: .18em; font-size: .84em; line-height: 1.18; }
+  & .code_cell:not(.reveal-skip) {
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+    padding-block: 0;
+  }
+  & .input,
+  & .inner_cell,
+  & .output_wrapper { min-width: 0; }
+  & .input .prompt,
+  & .input .prompt_container,
+  & .output_wrapper .prompt { display: none; }
+  & .CodeMirror { font-size: 20px; line-height: 1.16; }
+  & .CodeMirror-scroll { max-height: none; }
+  & .output_wrapper { padding-block: .25em; }
+  & .output_area { max-height: none; overflow: visible; }
+  & .output_subarea { max-width: 100%; padding: 0; }
+  & .output_area pre { font-size: 19px; line-height: 1.16; white-space: pre-wrap; overflow-wrap: anywhere; }
+}
+.rise-enabled .reveal .slides section[id^="slide-"]:has(> .text_cell :is(.lesson-3-fit-long, .live-quiz-fit-long)) {
+  & .code_cell { grid-template-columns: minmax(0, 4fr) minmax(0, 1fr); }
+  & .CodeMirror { font-size: 18px; }
+}
+.rise-enabled .reveal .slides section[id^="slide-"]:has(> .text_cell .output-below-code) {
+  & .code_cell:not(.reveal-skip) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  & .code_cell > .output_wrapper { grid-column: 1; grid-row: 2; }
+  & .output_subarea pre { white-space: pre-wrap; }
+}
+.rise-enabled .reveal .slides .text_cell_render > p.lesson-part-label {
+  margin: .08em 0 .35em;
+  font-size: .65em;
+  font-weight: bold;
+  color: #176250;
+}
+.rise-enabled .text_cell_render:has(> .exception-flow-copy) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: .28em .6em;
+  align-items: center;
+}
+.rise-enabled .text_cell_render:has(> .exception-flow-copy) > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: .1em;
+}
+.rise-enabled .exception-flow-copy { font-size: .78em; line-height: 1.22; }
+.rise-enabled .exception-flow-copy p { margin: .3em 0; }
+.rise-enabled .exception-flow-copy ul { margin: .3em 0; }
+.rise-enabled .text_cell_render:has(> .exception-flow-copy) > p { margin: 0; }
+.rise-enabled .text_cell_render:has(> .exception-flow-copy) > p:last-child {
+  grid-column: 2;
+  font-size: .52em;
+  line-height: 1.1;
+}
+.rise-enabled .text_cell_render:has(> .exception-flow-copy) img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 54vh;
+  object-fit: contain;
+}

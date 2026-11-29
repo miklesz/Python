@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" role="img" aria-labelledby="title">
+  <title id="title">Klasa Konto i dwa utworzone z niej obiekty z osobnymi saldami</title>
+  <rect x="125" y="14" width="370" height="112" rx="12" fill="#e8f1eb" stroke="#176250" stroke-width="3"/>
+  <path d="M310 127v37H153v31m157-31h157v31" fill="none" stroke="#176250" stroke-width="4"/>
+  <path d="m145 189 8 10 8-10m298 0 8 10 8-10" fill="none" stroke="#176250" stroke-width="4"/>
+  <g fill="#f8f2e3" stroke="#94722e" stroke-width="3">
+    <rect x="15" y="204" width="276" height="106" rx="12"/>
+    <rect x="329" y="204" width="276" height="106" rx="12"/>
+  </g>
+  <g fill="#183036" text-anchor="middle" font-family="sans-serif">
+    <g font-size="28" font-weight="bold">
+      <text x="310" y="55">Klasa Konto</text>
+      <text x="153" y="244">Konto Oli</text>
+      <text x="467" y="244">Konto Jana</text>
+    </g>
+    <g font-size="22">
+      <text x="310" y="91">Metody: wpłata i wypłata</text>
+      <text x="153" y="280">Saldo: 100 zł</text>
+      <text x="467" y="280">Saldo: 250 zł</text>
+    </g>
+  </g>
+</svg>
